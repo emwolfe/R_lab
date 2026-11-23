@@ -92,7 +92,7 @@ It is possible to clean these data in R, but for the purposes of this activity, 
 ## 1.2 Open the project in Posit Cloud
 You will need a free Posit Cloud account to complete the rest of the activity.
 
-1. Go to [posit.cloud](posit.cloud) and sign up for a free account (or log in to an existing account).
+1. Go to [Posit Cloud](https://posit.cloud/) and sign up for a free account (or log in to an existing account).
 2. Click **New Project**, then **New Project from Git Repository**.
 3. Paste this URL and click OK: `https://github.com/emwolfe/R_lab.git`
 4. Wait for the project to open. The repository is a self-contained project directory. Files will appear in the Files tab of the Viewer pane (bottom right).
