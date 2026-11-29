@@ -5,7 +5,8 @@ output:
   html_document: default
   toc: true
   number_sections: true
-  pdf_document: default
+  pdf_document: 
+    latex_engine: lualatex
 editor_options:
   chunk_output_type: console
   markdown: 
@@ -17,6 +18,14 @@ pre code {
   white-space: pre-wrap;
 }
 ```
+
+```{r knitr_opts, echo=F, results='hide', message=F, warning=F}
+install.packages("formatR")
+library(formatR)
+knitr::opts_chunk$set(tidy.opts = list(width.cutoff = 60), tidy = TRUE)
+options(width=60)
+```
+
 
 This is a single-session laboratory activity that introduces students to statistical analysis in [R](https://www.r-project.org/) using publicly available water quality data from the Elwha River estuary (Washington, USA). The data come from the USGS data release [Water quality in the Elwha River estuary, Washington, from 2006 to 2014 (doi:10.5066/F75B00N4)](https://www.usgs.gov/data/ecological-parameters-elwha-river-estuary-and-during-dam-removal-ver-20-august-2020). 
 
