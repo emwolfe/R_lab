@@ -428,7 +428,7 @@ pH_plot #displays the plot
 ### Q9 & Q10
 What is the output in the viewer pane for your graphs? Insert a copy of your bar plots to answer Questions 9 and 10 in the write-up that will be submitted for grading.
 
-# 5. Scatterplots and Linear Regression
+## 4.3. Scatterplots and linear regression
 We used t-tests and ANOVA to determine if there were significant differences among independent categorical variables and dependent continuous variables. We can examine relationships between continuous variables with regression. First we can plot the continuous variables against each other in a scatterplot:
 
 ```{r ph_DO_scatter}
