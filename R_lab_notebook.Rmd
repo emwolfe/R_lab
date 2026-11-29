@@ -92,7 +92,7 @@ It is possible to clean these data in R, but for the purposes of this activity, 
 ## 1.2 Open the project in Posit Cloud
 You will need a free Posit Cloud account to complete the rest of the activity.
 
-1. Go to [posit.cloud](posit.cloud) and sign up for a free account (or log in to an existing account).
+1. Go to [Posit Cloud](https://posit.cloud/) and sign up for a free account (or log in to an existing account).
 2. Click **New Project**, then **New Project from Git Repository**.
 3. Paste this URL and click OK: `https://github.com/emwolfe/R_lab.git`
 4. Wait for the project to open. The repository is a self-contained project directory. Files will appear in the Files tab of the Viewer pane (bottom right).
@@ -423,7 +423,7 @@ pH_plot #displays the plot
 ### Q9 & Q10
 What is the output in the viewer pane for your graphs? Insert a copy of your bar plots to answer Questions 9 and 10 in the write-up that will be submitted for grading.
 
-# 5. Scatterplots and Linear Regression
+## 4.3 Scatterplots and Linear Regression
 We used t-tests and ANOVA to determine if there were significant differences among independent categorical variables and dependent continuous variables. We can examine relationships between continuous variables with regression. First we can plot the continuous variables against each other in a scatterplot:
 
 ```{r ph_DO_scatter}
